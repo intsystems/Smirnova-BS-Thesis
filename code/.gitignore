@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.venv-microtest/
+.cache/
+outputs/
+reports/
+datasets/
+data/
+prepared/
+*.pyc

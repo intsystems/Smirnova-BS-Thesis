@@ -1,0 +1,33 @@
+{
+  "train_fraction": 0.6,
+  "validation_fraction": 0.2,
+  "k_grid": [3],
+  "theta_grid": [0.0, 2.0],
+  "seeds": [0],
+  "methods": [
+    "persistence",
+    "sensor_smap",
+    "raw_smap",
+    "pls",
+    "cca",
+    "ccm",
+    "pls_ae",
+    "pls_ccm"
+  ],
+  "threads": 1,
+  "ccm_embedding": 3,
+  "ccm_delay": 1,
+  "training": {
+    "epochs": 3,
+    "eval_every": 1,
+    "batch_size": 0,
+    "learning_rate": 0.001,
+    "lr_step": 250,
+    "lr_gamma": 0.5,
+    "lambda_x": 1.0,
+    "lambda_y": 1.0,
+    "lambda_cov": 0.1,
+    "lambda_cm_grid": [1.0],
+    "eta": 1.0
+  }
+}
